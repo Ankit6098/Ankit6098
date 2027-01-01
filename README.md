@@ -39,9 +39,9 @@
 
 ### Socials
 
-<a target="blank" href="https://ankithub.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-ankithub.vercel.app-EE0000?style=for-the-badge" alt="Portfolio" /></a>
-<a target="blank" href="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a target="blank" href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a target="_blank" href="https://ankithub.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-ankithub.vercel.app-EE0000?style=for-the-badge" alt="Portfolio" /></a>
+<a target="_blank" thref="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a target="_blank" href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 ### GitHub stats
 
