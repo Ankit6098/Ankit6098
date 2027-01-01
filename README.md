@@ -5,7 +5,7 @@
 ### Software Engineer in Mumbai, building complete products across web, mobile, backend, cloud and AI.
 
 - 🌍 Based in Mumbai, India
-- 💼 Software Developer at MInSysT Consulting since July 2024, with 3+ years of building products
+- 💼 Software Engineer at MInSysT Consulting since July 2024, with 3+ years of building products
 - 🖥️ Portfolio: [ankithub.vercel.app](https://ankithub.vercel.app/)
 - 🤝 Looking to build something new in this AI era. Connect to build with me.
 
