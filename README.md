@@ -7,7 +7,7 @@
 - 🌍 Based in Mumbai, India
 - 💼 Software Developer at MInSysT Consulting since July 2024, with 3+ years of building products
 - 🖥️ Portfolio: [ankithub.vercel.app](https://ankithub.vercel.app/)
-- 🤝 Looking to build something new in this new era. Connect to build with me.
+- 🤝 Looking to build something new in this AI era. Connect to build with me.
 
 ### What I'm building
 
