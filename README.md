@@ -5,9 +5,9 @@
 ### Software Engineer in Mumbai, building complete products across web, mobile, backend, cloud and AI.
 
 - 🌍 Based in Mumbai, India
-- 💼 Software Engineer at MInSysT Consulting since July 2024, with 3+ years of building products
+- 💼 Software Developer at MInSysT Consulting since July 2024, with 3+ years of building products
 - 🖥️ Portfolio: [ankithub.vercel.app](https://ankithub.vercel.app/)
-- 🤝 Looking to build something new in this AI era. Connect to build with me.
+- 🤝 Looking to build something new in this new era. Connect to build with me.
 
 ### What I'm building
 
@@ -39,9 +39,9 @@
 
 ### Socials
 
-<a target="_blank" href="https://ankithub.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-ankithub.vercel.app-EE0000?style=for-the-badge" alt="Portfolio" /></a>
-<a target="_blank" thref="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a target="_blank" href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://ankithub.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-ankithub.vercel.app-EE0000?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 ### GitHub stats
 
