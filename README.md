@@ -1,9 +1,11 @@
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30" alt="" /> I'm Ankit Vishwakarma
 
+<img align="right" width="200" src="https://media.tenor.com/67xWiDTLLrgAAAAC/hacker-cat-hacker.gif" alt="Cat typing fast on a laptop" />
+
 ### Software Engineer in Mumbai, building complete products across web, mobile, backend, cloud and AI.
 
 - 🌍 Based in Mumbai, India
-- 💼 Software Developer at MInSysT Consulting since July 2024, with 3+ years of building products
+- 💼 Software Engineer at MInSysT Consulting since July 2024, with 3+ years of building products
 - 🖥️ Portfolio: [ankithub.vercel.app](https://ankithub.vercel.app/)
 - 🤝 Looking to build something new in this AI era. Connect to build with me.
 
