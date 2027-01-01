@@ -1,37 +1,52 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ankit Vishwakarma
-========================================================================================================================================
+# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30" alt="" /> I'm Ankit Vishwakarma
 
-I am Full Stack Developer.
---------------------------
+### Software Engineer in Mumbai, building complete products across web, mobile, backend, cloud and AI.
 
-*   🌍  I'm based in Mumbai, India
-*   🖥️  See my portfolio at <a target="_blank" rel="no-referrer" href='https://ankithub.vercel.app/'>Portfolio 🚀</a>
-*   🤝  I'm open to collaborating on interesting projects as a developer
+- 🌍 Based in Mumbai, India
+- 💼 Software Developer at MInSysT Consulting since July 2024, with 3+ years of building products
+- 🖥️ Portfolio: [ankithub.vercel.app](https://ankithub.vercel.app/)
+- 🤝 Looking to build something new in this new era. Connect to build with me.
 
+### What I'm building
+
+**[I2OC Agent](https://ankithub.vercel.app/#work)**: a self-hosted AI engineering platform for Claude Code. Connect a project's repositories in one place, and Claude learns the whole system from its code, commits and branches. It talks to Claude Code through an MCP server I wrote from scratch. In development: one prompt that builds a change across the backend, frontend, database and mobile apps, runs the tests and opens a merge request.
+
+### Selected work
+
+- **[I2OC and I2OC Gold](https://ankithub.vercel.app/experience/i2oc)**: single-codebase inventory and commerce platform on Vue.js, with the mShop and AU Silver bundle apps. [i2oc.com](https://i2oc.com/) · [i2ocgold.com](https://i2ocgold.com/)
+- **[XCIBIL](https://play.google.com/store/apps/details?id=com.xcibil.app)**: finance app on Flutter and Node.js, with Tally ERP integration and automated GST reminders.
+- **[Custom NVR CCTV cloud storage](https://ankithub.vercel.app/experience/cctv)**: FFmpeg records over RTSP on an old laptop, the footage goes to Google Drive, and PostgreSQL keeps the metadata.
+- **[AerialBorne](https://www.aerialborne.com/)**: multi-role service platform with customer, pilot and admin portals.
+- **[Amour Home Salon](https://www.amourhomesalon.in/)**: time-slot booking platform on Next.js, Node.js and MongoDB.
 
 ### Skills
 
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/1051/1051277.png" width="36" height="36" alt="HTML5" />
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" width="36" height="36" alt="CSS3" /></a> &nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" width="36" height="36" alt="JavaScript" /></a> &nbsp;
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" width="36" height="36" alt="React" /></a> &nbsp; 
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968358.png" width="36" height="36" alt="Sass" /></a> &nbsp; 
-<a href="https://nodejs.org/en" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968322.png" width="36" height="36" alt="nodejs" /></a> &nbsp; 
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" width="80" height="26" alt="express" /></a> &nbsp; 
-<a href="https://ejs.co/" target="_blank" rel="noreferrer"><img src="https://www.vhv.rs/dpng/d/543-5432188_logo-ejs-logo-png-transparent-png.png" width="50" height="26" alt="ejs" /></a> &nbsp; 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="mongodb" /></a> &nbsp;
-<a href="https://mongoosejs.com/" target="_blank" rel="noreferrer"><img src="https://mongoosejs.com/docs/images/mongoose5_62x30_transparent.png" width="46" height="36" alt="mongoose" /></a> &nbsp;
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="mysql" /></a> &nbsp;
-<a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" width="36" height="36" alt="github" /></a> &nbsp;
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="git" /></a> &nbsp;
-<a href="https://helpx.adobe.com/xd/get-started.html" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/5611/5611129.png" width="36" height="36" alt="adobe xd" /></a> &nbsp;
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="java" /></a> &nbsp; 
+**Frontend and mobile**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,threejs,tailwind,flutter,dart" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Three.js, Tailwind CSS, Flutter, Dart" />
+
+**Backend and data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql" alt="Node.js, Express.js, PostgreSQL, MongoDB, MySQL" />
+
+**Cloud and tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,cloudflare,githubactions,git,github" alt="AWS, Docker, Cloudflare, GitHub Actions, Git, GitHub" />
+
+**Also:** Fastify, FFmpeg, RTSP and HLS streaming, Google Drive API, DigitalOcean, Claude Code, MCP, n8n
 
 ### Socials
 
-<a href="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> &nbsp; 
-<a href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/3670/3670157.png" width="32" height="32" /></a> &nbsp; 
+<a href="https://ankithub.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-ankithub.vercel.app-EE0000?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ankit-vishwakarma-6531221b0/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://discord.gg/vcByDNA" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-<p align="center"><img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=Ankit6098&show_icons=true&locale=en&layout=compact" alt="Ankit6098" /></p>
-<p align="center"><img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ankit6098&show_icons=true&theme=transparent" alt="Ankit6098" /></p>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ankit6098&" alt="Ankit6098" /></p>
+### GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ankit6098&theme=github_dark" height="165" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ankit6098&theme=github_dark" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Ankit6098&theme=dark&ring=EE0000&fire=EE0000&currStreakLabel=EE0000&disable_animations=true" alt="GitHub streak" />
+</p>
